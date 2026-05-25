@@ -1,0 +1,14 @@
+# LinkedIn job search queries
+# See: https://github.com/spinlud/py-linkedin-jobs-scraper#filters
+
+queries:
+  - query: "Data Engineer"
+    options:
+      locations:
+        - "Bangalore"
+      limit: 5
+      apply_link: true  # extract off-site apply URL when available (slower)
+      skip_promoted_jobs: false
+      filters:
+        relevance: RECENT
+        time: DAY  # last 24 hours (TimeFilters.DAY)
